@@ -68,7 +68,7 @@ export function StageExamPage({ stage }: { stage: number }) {
         return (
           <div className="exam-result">
             <div className={`result-title ${passed ? 'good' : 'bad'}`}>
-              {passed ? `Geçtin! ${solved}/${n} — Aşama ${stage} tamamlandı.` : `${solved}/${n}: bu aşamayı ünite ünite çalışmanı öneririz.`}
+              {passed ? `Geçtin! ${solved}/${n}, Aşama ${stage} tamamlandı.` : `${solved}/${n}: bu aşamayı ünite ünite çalışmanı öneririz.`}
             </div>
             <div className="lesson-footer">
               <button className="btn primary" onClick={() => navigate('/curriculum')}>

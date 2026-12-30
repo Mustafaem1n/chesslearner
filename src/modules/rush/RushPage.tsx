@@ -128,7 +128,7 @@ function RushRun({ mode, onAgain, onMenu }: { mode: ModeId; onAgain: () => void;
       <div className="rush-menu">
         <h1>Süre doldu!</h1>
         <div className="hero-number">{score}</div>
-        <p className="muted">{score > best ? 'Yeni rekor! 🎉' : `En iyi skorun: ${Math.max(best, score)}`}</p>
+        <p className="muted">{score > best ? 'Yeni rekor!' : `En iyi skorun: ${Math.max(best, score)}`}</p>
         <div className="puzzle-actions">
           <button className="btn primary" onClick={onAgain}>
             Tekrar oyna

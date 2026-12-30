@@ -96,7 +96,7 @@ export function PlacementPage() {
         <h1>Seviye testi</h1>
         <p className="muted">
           12 pozisyon, yaklaşık 8–10 dakika. Her pozisyonda en iyi hamleyi tahtada oyna. Doğru cevapladıkça sorular
-          zorlaşır, yanlışta kolaylaşır. İpucu yok, her pozisyonda tek şansın var — tahmin etmektense düşün.
+          zorlaşır, yanlışta kolaylaşır. İpucu yok, her pozisyonda tek şansın var; tahmin etmektense düşün.
         </p>
         <h3>Kendini nasıl tanımlarsın?</h3>
         <p className="muted small">Bu sadece başlangıç noktası; test seni doğru seviyeye taşıyacak.</p>

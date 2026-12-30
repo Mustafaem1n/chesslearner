@@ -73,6 +73,6 @@ export function statusText(s: GameStatus): string {
         'fifty-move': '50 hamle kuralı — berabere.',
       }[s.reason]
     case 'playing':
-      return `${s.turn === 'w' ? 'Beyaz' : 'Siyah'} oynar${s.check ? ' — şah!' : ''}`
+      return `${s.turn === 'w' ? 'Beyaz' : 'Siyah'} oynar${s.check ? ', şah!' : ''}`
   }
 }

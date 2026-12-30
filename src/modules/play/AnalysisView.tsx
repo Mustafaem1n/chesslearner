@@ -112,7 +112,7 @@ export function AnalysisView({ sans, userColor, startFen, onAnalysed }: Props) {
             <p className="muted small" style={{ margin: 0 }}>
               {mistakesByUser
                 ? `${mistakesByUser} hatan hata defterine eklendi; tekrar bölümünde karşına çıkacak.`
-                : 'Ciddi hata yok — tebrikler!'}
+                : 'Ciddi hata yok, tebrikler!'}
             </p>
           )}
           <svg className="eval-graph" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-label="Değerlendirme grafiği">
@@ -142,7 +142,7 @@ export function AnalysisView({ sans, userColor, startFen, onAnalysed }: Props) {
             <p className={`msg ${current.cls === 'blunder' || current.cls === 'mistake' ? 'bad' : current.cls === 'inaccuracy' ? 'info' : 'good'}`}>
               {Math.floor(current.ply / 2) + 1}
               {current.color === 'w' ? '.' : '...'} {current.san}: {CLASS_LABEL[current.cls].label}
-              {current.cls !== 'best' && current.bestSan ? ` — en iyisi ${current.bestSan}` : ''}
+              {current.cls !== 'best' && current.bestSan ? `, en iyisi ${current.bestSan}` : ''}
             </p>
           )}
           <div className="move-grid">

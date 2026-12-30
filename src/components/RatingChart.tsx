@@ -15,7 +15,7 @@ export function RatingChart({ points, height = 180 }: { points: Point[]; height?
   const width = 560
   const pad = { l: 40, r: 12, t: 12, b: 24 }
   if (points.length < 2) {
-    return <p className="muted small">Grafik için biraz daha antrenman gerekiyor — her gün çözdüklerin burada birikecek.</p>
+    return <p className="muted small">Grafik için biraz daha antrenman gerekiyor. Her gün çözdüklerin burada birikecek.</p>
   }
   const rs = points.map((p) => p.r)
   const lo = Math.floor((Math.min(...rs) - 30) / 50) * 50

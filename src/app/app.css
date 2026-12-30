@@ -75,24 +75,10 @@ a.nav-item:hover {
   font-weight: 600;
 }
 
-.nav-item.disabled {
-  color: var(--text-muted);
-  cursor: default;
-}
-
 .nav-icon {
   width: 20px;
   text-align: center;
   font-size: 17px;
-}
-
-.soon {
-  margin-left: auto;
-  font-size: 11px;
-  padding: 1px 6px;
-  border-radius: 999px;
-  background: var(--surface-2);
-  color: var(--text-muted);
 }
 
 .main {
@@ -176,9 +162,6 @@ a.nav-item:hover {
   }
   .nav-item {
     white-space: nowrap;
-  }
-  .soon {
-    display: none;
   }
   .main {
     padding: 16px;

@@ -33,7 +33,7 @@ export const STAGE4: Stage = {
         {
           type: 'text',
           title: 'İzole vezir piyonu (IQP)',
-          text: 'd4 piyonu komşu piyonlardan yoksun. **IQP\'li taraf** (beyaz) için: alan ve aktif taşlar; e5 karesine at, şah kanadına saldırı, d4-d5 kırılması. **Karşı taraf** (siyah) için: d5 karesini abluka (en iyi abluka taşı at), taşları değişmek — oyunsonuna yaklaştıkça izole piyon zayıflar.',
+          text: 'd4 piyonu komşu piyonlardan yoksun. **IQP\'li taraf** (beyaz) için: alan ve aktif taşlar; e5 karesine at, şah kanadına saldırı, d4-d5 kırılması. **Karşı taraf** (siyah) için: d5 karesini abluka (en iyi abluka taşı at), taşları değişmek. Oyunsonuna yaklaştıkça izole piyon zayıflar.',
           moves: 'e4 c6 d4 d5 exd5 cxd5 c4 Nf6 Nc3 e6 Nf3 Be7 cxd5 Nxd5',
           marks: ['d4', 'd5', 'e5'],
         },

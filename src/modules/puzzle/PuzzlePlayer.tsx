@@ -302,7 +302,7 @@ export function PuzzlePlayer({
           {mode === 'practice' && !done && phase !== 'showing' && (
             <>
               <button className="btn" onClick={hint} disabled={phase !== 'user' || hintLevel >= 3}>
-                💡 İpucu {hintLevel > 0 ? `(${hintLevel}/3)` : ''}
+                İpucu {hintLevel > 0 ? `(${hintLevel}/3)` : ''}
               </button>
               <button className="btn" onClick={showSolution} disabled={phase !== 'user'}>
                 Çözümü göster

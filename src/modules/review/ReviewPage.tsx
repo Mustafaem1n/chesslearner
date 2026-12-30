@@ -181,7 +181,7 @@ export function DailyTaskPage({ task }: { task: string }) {
         footer={(solved, n) => (
           <div className="exam-result">
             <div className="result-title good">
-              {solved}/{n} çözüldü — görev tamam!
+              {solved}/{n} çözüldü, görev tamam!
             </div>
             <div className="lesson-footer">
               <button className="btn primary" onClick={() => navigate('/')}>

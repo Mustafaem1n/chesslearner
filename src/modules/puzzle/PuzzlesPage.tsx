@@ -146,7 +146,7 @@ export function PuzzlesPage() {
           {result && (
             <div className="result-box">
               <div className={`result-title ${result.o.success ? 'good' : 'bad'}`}>
-                {result.o.success ? 'Çözüldü' : 'Çözülemedi — hata defterine eklendi'}
+                {result.o.success ? 'Çözüldü' : 'Çözülemedi, hata defterine eklendi'}
               </div>
               <div className="muted small">
                 Bulmaca puanı {puzzle.rating} ·{' '}

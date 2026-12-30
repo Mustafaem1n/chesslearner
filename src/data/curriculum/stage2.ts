@@ -157,7 +157,7 @@ export const STAGE2: Stage = {
           fen: 'r6k/6pp/7N/8/8/1Q6/6PP/6K1 w - - 0 1',
           solution: ['b3g8', 'a8g8', 'h6f7'],
           acceptAnyMate: true,
-          comments: ['Qg8+!! Şah g8\'i alamaz (at koruyor), kale almak zorunda.', 'Nf7# — boğmaca mat!'],
+          comments: ['Qg8+!! Şah g8\'i alamaz (at koruyor), kale almak zorunda.', 'Nf7#, boğmaca mat!'],
         },
         { type: 'puzzles', text: 'Pratik: arka sıra matı.', themes: ['backRankMate'], count: 5 },
         { type: 'puzzles', text: 'Pratik: boğmaca mat.', themes: ['smotheredMate'], count: 4 },
@@ -233,7 +233,7 @@ export const STAGE2: Stage = {
         {
           type: 'text',
           title: 'Zorlayıcı hamleler',
-          text: 'İki hamlelik matlarda ilk hamle genellikle **şah**, **alma** ya da kaçınılmaz bir **tehdit**tir. Rakibin tüm cevaplarını kontrol et: hepsine karşı mat varsa doğru yoldasın. Örnek: Qb8! Rxb8 Rxb8# — vezir feda edilir, kale arkadan mat eder.',
+          text: 'İki hamlelik matlarda ilk hamle genellikle **şah**, **alma** ya da kaçınılmaz bir **tehdit**tir. Rakibin tüm cevaplarını kontrol et: hepsine karşı mat varsa doğru yoldasın. Örnek: Qb8! Rxb8 Rxb8#: vezir feda edilir, kale arkadan mat eder.',
           fen: '3r2k1/5ppp/8/8/8/8/1Q3PPP/1R4K1 w - - 0 1',
           arrows: [
             ['b2', 'b8', 'green'],

@@ -82,7 +82,7 @@ export function HalfGamePlayer({ game, onComplete, children, header, mode = 'pra
       return true
     }
     if (chess.isStalemate()) {
-      end(game.goal === 'draw', game.goal === 'draw' ? 'Pat — beraberlik sağlandı.' : 'Pat! Rakibe hamle bırakmalıydın.')
+      end(game.goal === 'draw', game.goal === 'draw' ? 'Pat, beraberlik sağlandı.' : 'Pat! Rakibe hamle bırakmalıydın.')
       return true
     }
     if (chess.isInsufficientMaterial() || chess.isThreefoldRepetition() || chess.isDraw()) {
@@ -108,11 +108,11 @@ export function HalfGamePlayer({ game, onComplete, children, header, mode = 'pra
 
     // Hedefin artık imkânsız olduğu durumlar
     if ((game.goal === 'win' || game.goal === 'promote') && userEval < 60) {
-      return end(false, 'Kazanç kaçtı — pozisyon artık kazanılmıyor.')
+      return end(false, 'Kazanç kaçtı, pozisyon artık kazanılmıyor.')
     }
     // Temel matlarda motor (tablebase olmadan) değerlendirmeyi düşük gösterebilir; ölçüt taş kaybıdır
     if (game.goal === 'mate' && material(chess, userColor) < initialMaterial) {
-      return end(false, 'Taş kaybettin — mat imkânı kaçtı.')
+      return end(false, 'Taş kaybettin, mat imkânı kaçtı.')
     }
     if (game.goal === 'draw' && userEval < -450) {
       return end(false, 'Pozisyon kaybedildi.')
@@ -127,13 +127,13 @@ export function HalfGamePlayer({ game, onComplete, children, header, mode = 'pra
     if (checkTerminal(chess, false)) return
 
     if (game.goal === 'promote' && countQueens(chess, userColor) > initialQueens) {
-      return end(true, 'Terfi tamam — vezir hayatta. Kazandın!')
+      return end(true, 'Terfi tamam, vezir hayatta. Kazandın!')
     }
     if (game.goal === 'win' && (userHasMate || userEval >= 1500)) {
       return end(true, 'Kazanılmış pozisyona ulaştın!')
     }
     if (usedMoves >= game.moveLimit) {
-      if (game.goal === 'draw') return end(true, `${game.moveLimit} hamle dayandın — beraberlik!`)
+      if (game.goal === 'draw') return end(true, `${game.moveLimit} hamle dayandın, beraberlik!`)
       return end(false, 'Hamle sınırı doldu.')
     }
     setPhase('user')
@@ -207,7 +207,7 @@ export function HalfGamePlayer({ game, onComplete, children, header, mode = 'pra
         <div className="puzzle-actions">
           {mode === 'practice' && phase !== 'done' && hintIdx < hints.length && (
             <button className="btn" onClick={() => setHintIdx((i) => i + 1)}>
-              💡 İpucu
+              İpucu
             </button>
           )}
           {mode === 'practice' && (

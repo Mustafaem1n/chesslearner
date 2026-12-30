@@ -133,7 +133,7 @@ export function LineTrainer({ pgn, side, mode, title, onComplete, children }: Pr
         )}
         {finished && (
           <p className={`msg ${mistakes ? 'info' : 'good'}`}>
-            Hat tamamlandı{mistakes ? ` (${mistakes} hata)` : ' — hatasız!'}
+            Hat tamamlandı{mistakes ? ` (${mistakes} hata)` : ', hatasız!'}
           </p>
         )}
         {finished && children}

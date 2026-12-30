@@ -136,7 +136,7 @@ export function StarsStep({ step, onDone, footer }: StepProps<'stars'>) {
       </div>
       {done && (
         <p className={`msg ${moves <= step.par ? 'good' : 'info'}`}>
-          {moves <= best ? 'Mükemmel — en kısa yol!' : moves <= step.par ? 'Harika!' : `Tamamlandı. ${best} hamlede yapmayı dene.`}
+          {moves <= best ? 'Mükemmel, en kısa yol!' : moves <= step.par ? 'Harika!' : `Tamamlandı. ${best} hamlede yapmayı dene.`}
         </p>
       )}
       <div className="puzzle-actions">

@@ -164,8 +164,8 @@ function Game({ setup, onNew, onRematch }: { setup: Setup; onNew: () => void; on
     (result === '1/2-1/2'
       ? 'Berabere'
       : (result === '1-0') === (setup.color === 'w')
-        ? 'Kazandın! 🎉'
-        : 'Kaybettin — analizden öğren.')
+        ? 'Kazandın!'
+        : 'Kaybettin, analizden öğren.')
 
   if (analyse) {
     return (
@@ -217,7 +217,7 @@ function Game({ setup, onNew, onRematch }: { setup: Setup; onNew: () => void; on
               onClick={() => finish(setup.color === 'w' ? '0-1' : '1-0', sans)}
               disabled={sans.length < 2}
             >
-              🏳 Terk et
+              Terk et
             </button>
           </div>
         ) : (

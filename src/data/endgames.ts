@@ -112,7 +112,7 @@ export const ENDGAMES: HalfGame[] = [
     rating: 1000,
     skills: ['endgame'],
     description:
-      'e2 piyonu için kilit kareler d4, e4, f4. Şahın bunlardan birindeyse kazanırsın — ama dikkat, Kd3 gibi geri hamleler beraberliğe gider.',
+      'e2 piyonu için kilit kareler d4, e4, f4. Şahın bunlardan birindeyse kazanırsın. Dikkat: Kd3 gibi geri hamleler beraberliğe gider.',
     hints: [
       'Şahını piyondan önce götür; piyonu acele sürme.',
       'Yedek piyon hamlesi (e2-e3) opozisyonu kazanmak için zaman kazandırır.',

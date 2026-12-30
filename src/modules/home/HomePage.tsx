@@ -136,7 +136,7 @@ export function HomePage() {
             )
           })}
         </ol>
-        {finished === tasks.length && <p className="msg good">Bugünkü antrenman tamam! Yarın görüşmek üzere. 🎉</p>}
+        {finished === tasks.length && <p className="msg good">Bugünkü antrenman tamam! Yarın görüşmek üzere.</p>}
       </section>
 
       <section className="dash-grid">

@@ -2,19 +2,19 @@
 
 https://chesslearner.vercel.app
 
-Seviyeni kısa ve **oynanarak yapılan** bir testle ölçen, sonra seni bulunduğun yerden adım adım yukarı taşıyan,
+Seviyeni kısa ve oynanarak yapılan bir testle ölçen, sonra seni bulunduğun yerden adım adım yukarı taşıyan,
 tamamen tarayıcıda çalışan bir satranç antrenörü.
 
 ## Özellikler
 
-- **Seviye testi** — 12 adaptif pozisyon (bulmacalar + motora karşı oyunsonu), 6 beceri alanında puan ve radar
-- **Müfredat** — 6 aşama, 37 ünite: ders → örnek → pratik → yarım oyun → ünite sınavı; aşama atlama sınavları
-- **Bulmacalar** — 11 bin+ Lichess bulmacası, puana ve zayıf alana göre seçim, kademeli ipucu, motorla çürütme
-- **Açılış antrenörü** — İtalyan, Londra, 1…e5, Vezir Gambiti Reddi ve tuzaklar; aralıklı tekrar (SM-2)
-- **Oyunsonları** — Temel matlar, opozisyon, Lucena, Philidor… motora karşı
-- **Günlük plan, hata defteri, seri** — yanlış çözülen her pozisyon aralıklarla tekrar sorulur
-- **Ekstralar** — hız taktiği, hamleyi tahmin et, görselleştirme, motora karşı oyun + analiz, PGN içe aktarma
-- **PWA** — çevrimdışı çalışır, telefona uygulama olarak eklenebilir
+- Seviye testi: 12 adaptif pozisyon (bulmacalar + motora karşı oyunsonu), 6 beceri alanında puan ve radar
+- Müfredat: 6 aşama, 37 ünite (ders, örnek, pratik, yarım oyun, ünite sınavı); aşama atlama sınavları
+- Bulmacalar: 11 bin+ Lichess bulmacası, puana ve zayıf alana göre seçim, kademeli ipucu, motorla çürütme
+- Açılış antrenörü: İtalyan, Londra, 1…e5, Vezir Gambiti Reddi ve tuzaklar; aralıklı tekrar (SM-2)
+- Oyunsonları: Temel matlar, opozisyon, Lucena, Philidor… motora karşı
+- Günlük plan, hata defteri, seri: yanlış çözülen her pozisyon aralıklarla tekrar sorulur
+- Ekstralar: hız taktiği, hamleyi tahmin et, görselleştirme, motora karşı oyun + analiz, PGN içe aktarma
+- PWA: çevrimdışı çalışır, telefona uygulama olarak eklenebilir
 
 ## Geliştirme
 
@@ -41,7 +41,7 @@ React 19 + TypeScript + Vite · chess.js · react-chessboard · Stockfish 18 (WA
 
 ## Kaynaklar ve lisanslar
 
-- Bulmacalar: [Lichess bulmaca veritabanı](https://database.lichess.org/#puzzles) — CC0
+- Bulmacalar: [Lichess bulmaca veritabanı](https://database.lichess.org/#puzzles), CC0
 - Motor: [Stockfish](https://github.com/official-stockfish/Stockfish) /
-  [stockfish.js](https://github.com/nmrugg/stockfish.js) — GPLv3. Motor dosyaları değiştirilmeden dağıtılır;
+  [stockfish.js](https://github.com/nmrugg/stockfish.js), GPLv3. Motor dosyaları değiştirilmeden dağıtılır;
   lisans metni yayında `/stockfish/COPYING.txt` adresindedir, kaynak kodu yukarıdaki bağlantılardadır.

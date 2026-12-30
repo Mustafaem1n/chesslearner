@@ -195,7 +195,7 @@ export function OpeningReviewPage() {
   const [item, setItem] = useState(() => due[0])
   const [done, setDone] = useState(false)
 
-  if (!item) return <p className="muted">Şu an tekrar zamanı gelen hat yok. 👏</p>
+  if (!item) return <p className="muted">Şu an tekrar zamanı gelen hat yok.</p>
   return (
     <div>
       <div className="lesson-head">
@@ -208,7 +208,7 @@ export function OpeningReviewPage() {
         pgn={item.line.pgn}
         side={lineSide(item.course, item.line)}
         mode="drill"
-        title={`${item.course.name} — ${item.line.name}`}
+        title={`${item.course.name}: ${item.line.name}`}
         onComplete={(r) => {
           reviewCard(lineCardId(item.course, item.line), r.mistakes === 0 ? 4 : r.mistakes === 1 ? 3 : 0)
           setDone(true)

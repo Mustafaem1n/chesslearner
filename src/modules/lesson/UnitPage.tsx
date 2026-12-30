@@ -122,7 +122,7 @@ function UnitPlayer({ unit }: { unit: Unit }) {
           return (
             <div className="exam-result">
               <div className={`result-title ${passed ? 'good' : 'bad'}`}>
-                {passed ? `Geçtin! ${solved}/${n}` : `${solved}/${n} — biraz daha pratik`}
+                {passed ? `Geçtin! ${solved}/${n}` : `${solved}/${n}, biraz daha pratik`}
               </div>
               <div className="lesson-footer">
                 {passed && next && (

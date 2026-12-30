@@ -1,4 +1,4 @@
-// Elle yazılmış içeriği doğrular: FEN geçerliliği, hamle yasallığı ve Stockfish değerlendirmesi.
+// Projeye özel içeriği (ders, açılış, oyunsonu) doğrular: FEN geçerliliği, hamle yasallığı ve Stockfish değerlendirmesi.
 // Kullanım: node scripts/verify-content.mjs
 import { Chess } from 'chess.js'
 import { ENDGAMES } from '../src/data/endgames.ts'

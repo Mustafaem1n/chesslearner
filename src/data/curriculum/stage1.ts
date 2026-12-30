@@ -98,7 +98,7 @@ export const STAGE1: Stage = {
       id: 'u1-opening-principles',
       stage: 1,
       title: 'Açılış prensipleri',
-      summary: 'Merkez, gelişim, rok — ezber yerine anlayış.',
+      summary: 'Merkez, gelişim, rok: ezber yerine anlayış.',
       skills: ['opening', 'strategy'],
       steps: [
         {
@@ -171,7 +171,7 @@ export const STAGE1: Stage = {
           moves: 'e4 e5 Qh5 Nc6 Bc4',
           solution: [['g7g6', 'd8e7', 'd8f6']],
           wrongFeedback: {
-            g8f6: 'Nf6?? Qxf7# — işte Çoban matı! At h5\'teki veziri kovalıyor gibi görünse de f7\'yi korumuyor.',
+            g8f6: 'Nf6?? Qxf7#, işte Çoban matı! At h5\'teki veziri kovalıyor gibi görünse de f7\'yi korumuyor.',
             g8h6: 'Nh6 f7\'yi korumuyor gibi görünür... aslında koruyor ama at kenarda kötü durur. g6 ya da Qe7 daha iyi.',
           },
           comments: ['Doğru! f7 artık güvende. g6 ile vezire de saldırırsın ve Nf6 ile tempo kazanarak gelişirsin.'],
@@ -189,7 +189,7 @@ export const STAGE1: Stage = {
           moves: 'e4 e5 Nf3 d6 Bc4 Bg4 Nc3 g6',
           solution: ['f3e5', 'g4d1', 'c4f7', 'e8e7', 'c3d5'],
           acceptAnyMate: true,
-          comments: ['Nxe5! Vezir "açmazda" ama asıl tehdit mat.', 'Bxf7+! Şah tek kareye kaçabiliyor.', 'Nd5# — Legal matı!'],
+          comments: ['Nxe5! Vezir "açmazda" ama asıl tehdit mat.', 'Bxf7+! Şah tek kareye kaçabiliyor.', 'Nd5#, Legal matı!'],
         },
       ],
     },
